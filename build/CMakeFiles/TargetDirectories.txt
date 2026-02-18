@@ -1,0 +1,7 @@
+/Users/avacarlson/Downloads/ThesisResearch/hackrf_modem3/build/CMakeFiles/tx_test.dir
+/Users/avacarlson/Downloads/ThesisResearch/hackrf_modem3/build/CMakeFiles/rx_view.dir
+/Users/avacarlson/Downloads/ThesisResearch/hackrf_modem3/build/CMakeFiles/rx_peak.dir
+/Users/avacarlson/Downloads/ThesisResearch/hackrf_modem3/build/CMakeFiles/tx_robust.dir
+/Users/avacarlson/Downloads/ThesisResearch/hackrf_modem3/build/CMakeFiles/rx_robust.dir
+/Users/avacarlson/Downloads/ThesisResearch/hackrf_modem3/build/CMakeFiles/edit_cache.dir
+/Users/avacarlson/Downloads/ThesisResearch/hackrf_modem3/build/CMakeFiles/rebuild_cache.dir

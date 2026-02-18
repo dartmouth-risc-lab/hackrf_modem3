@@ -1,0 +1,11 @@
+Starting HackRF BPSK TX test (CRC16+SEQ framing, selectable preamble) ...
+[TX] preamble_mode=custom preamble_bits=64 preamble_prefix=1010010101011010101001010101101010100101010110101010010101011010
+[TX] Payload bytes (384): 4c 6f 72 65 6d 20 69 70 73 75 6d 20 64 6f 6c 6f 72 20 73 69 74 20 61 6d 65 74 20 63 6f 6e 73 65 ...
+[TX] Payload bits: 3072
+[TX] repeat=25 gap_ms=20 duration=0 seq_start=0
+[TX] Packet bits total: 3184 (payload_bits=3072)
+[TX] Waveform samples (1 loop): 65472 (sps=8)
+[TX] Transmitting framed BPSK packets on 100 MHz.
+[TX] Burst mode: repeat=25 approx_seconds=0.8184
+[TX] TX stopped. sent_packets=25
+sent_packets=25

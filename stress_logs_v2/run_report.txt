@@ -1,0 +1,7 @@
+stress_preambles.sh v2
+Timestamp: 2026-01-22 13:50:40
+RX_BIN: ./build/rx_view
+TX_BIN: ./build/tx_test
+RUN_RX_SECONDS=9 STARTUP_DELAY=0.8 COOLDOWN=0.4
+TX_REPEAT=40 TX_GAP_MS=25 TX_DEV_INDEX=1
+

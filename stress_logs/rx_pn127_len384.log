@@ -1,0 +1,33 @@
+[View] Using liquid-dsp symsync (matched filter + timing recovery).
+[View] preamble_mode=pn127 preamble_bits=127 preamble_prefix=1111101111011110111101111011110111101111011110111101111011110111...
+[View] RX started. Ctrl+C to stop.
+[Main] Captured 393216 samples, 49152 symbols
+[Diag] mode=hard best_corr=0.606299 best_idx=1 bits=49152
+[Diag] mode=hard_inv best_corr=0 best_idx=0 bits=49152
+[Diag] mode=diff best_corr=0 best_idx=0 bits=49151
+[Diag] mode=diff_inv best_corr=0.606299 best_idx=1 bits=49151
+[Main] Captured 1179648 samples, 102831 symbols
+[Diag] mode=hard best_corr=0.606299 best_idx=0 bits=102831
+[Diag] mode=hard_inv best_corr=0 best_idx=0 bits=102831
+[Diag] mode=diff best_corr=0 best_idx=0 bits=102830
+[Diag] mode=diff_inv best_corr=0.606299 best_idx=0 bits=102830
+score mode=liquid preamble_hits=0 frame_tries=0 crc_pass=0 crc_fail=0 unique_ok=0 dupe_ok=0
+[Main] Captured 2490368 samples, 168367 symbols
+[Diag] mode=hard best_corr=0.889764 best_idx=121849 bits=168367
+[Diag] mode=hard_inv best_corr=0.653543 best_idx=154832 bits=168367
+[Diag] mode=diff best_corr=0.984252 best_idx=14637 bits=168366
+[View] Saved rx_bits.txt (168366 bits) and rx_syms.txt (168367 symbols).
+[PKT] ok=1 mode=diff hit=0 delta=0 bytes=MSB len_bits=3072 seq=0 crc_shift=0
+[PKT] ok=1 mode=diff hit=1 delta=0 bytes=MSB len_bits=3072 seq=0 crc_shift=0
+[Diag] mode=diff_inv best_corr=0.606299 best_idx=0 bits=168366
+score mode=liquid preamble_hits=10 frame_tries=306 crc_pass=2 crc_fail=16 unique_ok=1 dupe_ok=1 last_seq=0
+[Main] Captured 4587520 samples, 266671 symbols
+[Diag] mode=hard best_corr=1 best_idx=23985 bits=266671
+[View] Saved rx_bits.txt (266671 bits) and rx_syms.txt (266671 symbols).
+[Diag] mode=hard_inv best_corr=1 best_idx=40479 bits=266671
+[View] Saved rx_bits.txt (266671 bits) and rx_syms.txt (266671 symbols).
+[Diag] mode=diff best_corr=0.622047 best_idx=65221 bits=266670
+[Diag] mode=diff_inv best_corr=0.622047 best_idx=65974 bits=266670
+score mode=liquid preamble_hits=14 frame_tries=442 crc_pass=2 crc_fail=16 unique_ok=1 dupe_ok=1 last_seq=0
+[Main] Captured 7077888 samples, 315823 symbols
+[Diag] mode=hard best_corr=0 best_idx=0 bits=315823

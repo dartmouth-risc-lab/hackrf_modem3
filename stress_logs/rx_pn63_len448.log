@@ -1,0 +1,74 @@
+[View] Using liquid-dsp symsync (matched filter + timing recovery).
+[View] preamble_mode=pn63 preamble_bits=63 preamble_prefix=111101111101111101111101111101111101111101111101111101111101111
+[View] RX started. Ctrl+C to stop.
+[Main] Captured 393216 samples, 49152 symbols
+[Diag] mode=hard best_corr=0.68254 best_idx=1 bits=49152
+[Diag] mode=hard_inv best_corr=0 best_idx=0 bits=49152
+[Diag] mode=diff best_corr=0 best_idx=0 bits=49151
+[Diag] mode=diff_inv best_corr=0.68254 best_idx=1 bits=49151
+[Main] Captured 1048576 samples, 86383 symbols
+[Diag] mode=hard best_corr=0.68254 best_idx=0 bits=86383
+[Diag] mode=hard_inv best_corr=0 best_idx=0 bits=86383
+[Diag] mode=diff best_corr=0 best_idx=0 bits=86382
+[Diag] mode=diff_inv best_corr=0.68254 best_idx=0 bits=86382
+[Main] Captured 1966080 samples, 119151 symbols
+[Diag] mode=hard best_corr=0.809524 best_idx=93095 bits=119151
+[Diag] mode=hard_inv best_corr=0.714286 best_idx=66921 bits=119151
+[Diag] mode=diff best_corr=0.968254 best_idx=58308 bits=119150
+[View] Saved rx_bits.txt (119150 bits) and rx_syms.txt (119151 symbols).
+[Diag] mode=diff_inv best_corr=0.68254 best_idx=0 bits=119150
+score mode=liquid preamble_hits=1 frame_tries=34 crc_pass=0 crc_fail=2 unique_ok=0 dupe_ok=0
+[Main] Captured 3276800 samples, 168303 symbols
+[Diag] mode=hard best_corr=0.809524 best_idx=39260 bits=168303
+[Diag] mode=hard_inv best_corr=0.746032 best_idx=108826 bits=168303
+[Diag] mode=diff best_corr=0.968254 best_idx=134911 bits=168302
+[View] Saved rx_bits.txt (168302 bits) and rx_syms.txt (168303 symbols).
+[Diag] mode=diff_inv best_corr=0.714286 best_idx=136337 bits=168302
+[Main] Captured 4718592 samples, 184687 symbols
+[Diag] mode=hard best_corr=0.68254 best_idx=0 bits=184687
+[Diag] mode=hard_inv best_corr=0 best_idx=0 bits=184687
+[Diag] mode=diff best_corr=0 best_idx=0 bits=184686
+[Diag] mode=diff_inv best_corr=0.68254 best_idx=0 bits=184686
+score mode=liquid preamble_hits=2 frame_tries=68 crc_pass=0 crc_fail=4 unique_ok=0 dupe_ok=0
+[Main] Captured 5505024 samples, 102767 symbols
+[Diag] mode=hard best_corr=0.68254 best_idx=0 bits=102767
+[Diag] mode=hard_inv best_corr=0 best_idx=0 bits=102767
+[Diag] mode=diff best_corr=0 best_idx=0 bits=102766
+[Diag] mode=diff_inv best_corr=0.68254 best_idx=0 bits=102766
+[Main] Captured 6029312 samples, 69999 symbols
+[Diag] mode=hard best_corr=0.68254 best_idx=0 bits=69999
+[Diag] mode=hard_inv best_corr=0 best_idx=0 bits=69999
+[Diag] mode=diff best_corr=0 best_idx=0 bits=69998
+[Diag] mode=diff_inv best_corr=0.68254 best_idx=0 bits=69998
+[Main] Captured 6422528 samples, 53615 symbols
+[Diag] mode=hard best_corr=0.68254 best_idx=0 bits=53615
+[Diag] mode=hard_inv best_corr=0 best_idx=0 bits=53615
+[Diag] mode=diff best_corr=0 best_idx=0 bits=53614
+[Diag] mode=diff_inv best_corr=0.68254 best_idx=0 bits=53614
+score mode=liquid preamble_hits=2 frame_tries=68 crc_pass=0 crc_fail=4 unique_ok=0 dupe_ok=0
+[Main] Captured 6815744 samples, 53615 symbols
+[Diag] mode=hard best_corr=0.68254 best_idx=0 bits=53615
+[Diag] mode=hard_inv best_corr=0 best_idx=0 bits=53615
+[Diag] mode=diff best_corr=0 best_idx=0 bits=53614
+[Diag] mode=diff_inv best_corr=0.68254 best_idx=0 bits=53614
+[Main] Captured 7208960 samples, 53615 symbols
+[Diag] mode=hard best_corr=0.68254 best_idx=0 bits=53615
+[Diag] mode=hard_inv best_corr=0 best_idx=0 bits=53615
+[Diag] mode=diff best_corr=0 best_idx=0 bits=53614
+[Diag] mode=diff_inv best_corr=0.68254 best_idx=0 bits=53614
+[Main] Captured 7602176 samples, 53615 symbols
+[Diag] mode=hard best_corr=0.68254 best_idx=0 bits=53615
+[Diag] mode=hard_inv best_corr=0 best_idx=0 bits=53615
+[Diag] mode=diff best_corr=0 best_idx=0 bits=53614
+[Diag] mode=diff_inv best_corr=0.68254 best_idx=0 bits=53614
+score mode=liquid preamble_hits=2 frame_tries=68 crc_pass=0 crc_fail=4 unique_ok=0 dupe_ok=0
+[Main] Captured 7995392 samples, 53615 symbols
+[Diag] mode=hard best_corr=0.68254 best_idx=0 bits=53615
+[Diag] mode=hard_inv best_corr=0 best_idx=0 bits=53615
+[Diag] mode=diff best_corr=0 best_idx=0 bits=53614
+[Diag] mode=diff_inv best_corr=0.68254 best_idx=0 bits=53614
+[Main] Captured 8388608 samples, 53615 symbols
+[Diag] mode=hard best_corr=0.68254 best_idx=0 bits=53615
+[Diag] mode=hard_inv best_corr=0 best_idx=0 bits=53615
+[Diag] mode=diff best_corr=0 best_idx=0 bits=53614
+[Diag] mode=diff_inv best_corr=0.68254 best_idx=0 bits=53614
